@@ -7,3 +7,5 @@
 env\Scripts\activate
 pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
+1
+pip install путь\к\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl
