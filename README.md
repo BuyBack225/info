@@ -9,3 +9,5 @@ pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 1
 env\Scripts\python.exe -m pip install tinyaes
+2
+https://pypi.org/project/tinyaes/1.1.3rc1/#files
