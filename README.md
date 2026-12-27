@@ -8,6 +8,6 @@ env\Scripts\activate
 pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 1
-env\Scripts\python.exe -m pip install --upgrade pyinstaller -i https://pypi.tuna.tsinghua.edu.cn/simple
+env\Scripts\python.exe -m pip install "pyinstaller==5.13.2" -i https://pypi.tuna.tsinghua.edu.cn/simple
 2
 env\Scripts\python.exe -m pip show pyinstaller
