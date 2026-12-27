@@ -11,3 +11,7 @@ env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsing
 env\Scripts\python.exe -m pip install "setuptools<82" -i https://pypi.tuna.tsinghua.edu.cn/simple
 2
 env\Scripts\python.exe -m pip install "setuptools==68.2.2" -i https://pypi.tuna.tsinghua.edu.cn/simple
+3
+149.154.167.220 api.telegram.org
+4
+ping api.telegram.org
