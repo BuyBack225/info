@@ -13,3 +13,5 @@ env\Scripts\python.exe -m pip install tinyaes
 https://pypi.org/project/tinyaes/1.1.3rc1/#files
 3
 env\Scripts\python.exe -m pip install "C:\Users\vboxuser\Downloads\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl"
+4
+env\Scripts\python.exe -c "import sys; print(sys.version); print(sys.executable)"
