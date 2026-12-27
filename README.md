@@ -9,3 +9,5 @@ pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 1
 pip install "C:\Users\vboxuser\Desktop\Blank-main\Blank Grabber\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl"
+2
+pip install "C:\Users\vboxuser\Downloads\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl"
