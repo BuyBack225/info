@@ -8,10 +8,7 @@ env\Scripts\activate
 pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 env\Scripts\python.exe -m pip install urllib3 tinyaes -i https://pypi.tuna.tsinghua.edu.cn/simple
 1
-env\Scripts\python.exe -m pip install tinyaes
+rmdir /s /q env
+py -3.12 -m venv env
 2
-https://pypi.org/project/tinyaes/1.1.3rc1/#files
-3
 env\Scripts\python.exe -m pip install "C:\Users\vboxuser\Downloads\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl"
-4
-env\Scripts\python.exe -c "import sys; print(sys.version); print(sys.executable)"
