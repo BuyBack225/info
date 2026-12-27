@@ -15,3 +15,5 @@ pip install "C:\Users\vboxuser\Downloads\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.
 https://pypi.org/project/tinyaes/1.1.1/#files
 4
 env\Scripts\python.exe -m pip install "C:\Users\vboxuser\Downloads\tinyaes-1.1.3rc1-cp312-cp312-win_amd64.whl"
+5
+env\Scripts\python.exe -m pip install urllib3 -i https://pypi.tuna.tsinghua.edu.cn/simple
