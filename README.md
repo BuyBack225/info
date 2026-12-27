@@ -2,3 +2,4 @@
 1469431540
  py -3.12 -m pip install customtkinter Pillow urllib3 requests cryptography pywin32 wmi pyaes pyinstaller -i https://pypi.tuna.tsinghua.edu.cn/simple
 [1351438/Blank-Grabber](https://github.com/1351438/Blank-Grabber/tree/main)
+1469431540
